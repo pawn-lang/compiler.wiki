@@ -35,7 +35,7 @@ f(b) {
 }
 ```
 
-### Pass-By-Value
+### Pass-By-Reference
 
 And, you can add an ampersand to tell the compiler to pass by reference:
 
