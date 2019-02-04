@@ -285,7 +285,7 @@ Source()
 In both the above examples, the solution is to make `arr` `const` in `Target`:
 
 ```pawn
-Target(arr[])
+Target(const arr[])
 {
 }
 ```
