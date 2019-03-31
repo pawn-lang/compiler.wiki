@@ -221,7 +221,7 @@ There is a new command line switch `-E` that tells the compiler to treat any war
 Breaking changes
 ----------------
 
-The following changes may break existing code (use -Z to disable them):
+The following changes may break existing code:
 
 ### No automatic #include guards
 
@@ -237,6 +237,8 @@ In order to make it possible to include the same file multiple times without get
 
 // code goes here
 ```
+
+The old behaviour can be restored with compatibility mode (`-Z` flag).
 
 ### New __Pawn value
 
