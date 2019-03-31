@@ -238,7 +238,7 @@ In order to make it possible to include the same file multiple times without get
 // code goes here
 ```
 
-The old behaviour can be restored with compatibility mode (`-Z` flag).
+The old behaviour can be restored with [Compatibility Mode](https://github.com/pawn-lang/compiler/wiki/Compatibility-mode)
 
 ### New __Pawn value
 
