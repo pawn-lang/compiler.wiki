@@ -17,12 +17,12 @@ Otherwise:
   CMake to system PATH" to make your life easier.
 
 - Generate a Visual Studio project. In Command Prompt or Powershell execute the
-  following:
+  following (which will auto-detect your compiler and set to build for 32-bit):
 
   ```cmd
   cd C:\Pawn
   mkdir build && cd build
-  cmake ..\source\compiler -G "Visual Studio 15 2017"
+  cmake ..\source\compiler -A Win32
   ```
 
 - From the same directory as in the previous step run:
